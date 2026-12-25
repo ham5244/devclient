@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "devclient",
+  "version": "${version}",
+  "name": "Dev Client",
+  "description": "Singleplayer mechanics testing client",
+  "environment": "client",
+  "entrypoints": { "client": ["com.client.core.DevClient"] },
+  "mixins": ["devclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

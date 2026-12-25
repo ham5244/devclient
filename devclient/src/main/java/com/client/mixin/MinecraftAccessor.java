@@ -1,0 +1,14 @@
+package com.client.mixin;
+
+import net.minecraft.client.Minecraft;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.gen.Accessor;
+
+@Mixin(Minecraft.class)
+public interface MinecraftAccessor {
+    @Accessor("rightClickDelay")
+    int devclient$getRightClickDelay();
+
+    @Accessor("rightClickDelay")
+    void devclient$setRightClickDelay(int ticks);
+}
